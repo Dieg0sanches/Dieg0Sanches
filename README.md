@@ -1,4 +1,4 @@
-#PT-BR
+## BR Português
 # Olá, eu sou Diego Sanches 👋
 
 Administrador de Empresas em transição para Ciência de Dados e IA, 
@@ -24,7 +24,7 @@ gestão a análises que apoiem decisões de negócio.
 - diegochavessanches83@gmail.com
 
 ------------------------------------------------------------------------------------------------------
-#EN-US
+## US English
 # Hi, I’m Diego Sanches 👋
 
 Business Administrator transitioning into Data Science and AI, 
