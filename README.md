@@ -36,7 +36,7 @@ I combine business insight with data analysis to support decision-making.
 - [Credit card fraud detection](https://github.com/Dieg0sanches/deteccao-fraude-cartao):
   comparison of models on imbalanced data.
 - [Titanic: data cleaning and preparation](https://github.com/Dieg0sanches/titanic-sobrevivencia):
-  data processing with Python and pandas.
+  data processing with Python and Pandas.
 
 ## Tools
 Python, pandas, NumPy, scikit-learn, XGBoost, SQL and Power BI
