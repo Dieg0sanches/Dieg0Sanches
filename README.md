@@ -10,7 +10,7 @@ Uno visão de negócio e análise de dados para apoiar decisões.
 - [Detecção de fraude em cartão de crédito](https://github.com/Dieg0sanches/deteccao-fraude-cartao):
   comparação de modelos em dados desbalanceados.
 - [Titanic: limpeza e preparação de dados](https://github.com/Dieg0sanches/titanic-sobrevivencia):
-  tratamento de dados com Python e pandas.
+  tratamento de dados com Python e Pandas.
 
 ## Ferramentas
 Python, pandas, NumPy, scikit-learn, XGBoost, SQL e Power BI
