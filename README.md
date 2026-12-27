@@ -1,8 +1,8 @@
 ## BR Português
 # Olá, eu sou Diego Sanches 👋
 
-Administrador de Empresas em transição para Ciência de Dados e IA, 
-com pós-graduação na área concluída em 2025.
+Administrador de Empresas com pós-graduação em Ciência de Dados e IA. 
+Uno visão de negócio e análise de dados para apoiar decisões.
 
 📍 São Paulo, SP
 
@@ -27,8 +27,8 @@ gestão a análises que apoiem decisões de negócio.
 ## US English
 # Hi, I’m Diego Sanches 👋
 
-Business Administrator transitioning into Data Science and AI, 
-with a postgraduate degree in the field completed in 2025.
+Business Administrator with a postgraduate degree in Data Science and AI. 
+I combine business insight with data analysis to support decision-making.
 
 📍 São Paulo, Brazil
 
