@@ -24,7 +24,7 @@ gestão a análises que apoiem decisões de negócio.
 - diegochavessanches83@gmail.com
 
 ------------------------------------------------------------------------------------------------------
-#EN
+#EN-US
 # Hi, I’m Diego Sanches 👋
 
 Business Administrator transitioning into Data Science and AI, 
