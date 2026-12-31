@@ -11,6 +11,8 @@ Uno visão de negócio e análise de dados para apoiar decisões.
   comparação de modelos em dados desbalanceados.
 - [Titanic: limpeza e preparação de dados](https://github.com/Dieg0sanches/titanic-sobrevivencia):
   tratamento de dados com Python e Pandas.
+- [Data Pilot com Streamlit e Dados](https://github.com/Dieg0sanches/Datapilot-Agent):
+  Criação de uma API com Chatbot e Agent para Dados de Venda/Cancelamentos/Devoluções.
 
 ## Ferramentas
 Python, pandas, NumPy, scikit-learn, XGBoost, SQL e Power BI
